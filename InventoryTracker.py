@@ -12,4 +12,3 @@ class InventoryTracker:
         if item_name in self.inventory:
             return self.inventory[item_name]
         return "Item not found"
-    
